@@ -143,7 +143,6 @@ scikit-learn>=1.3
 | Real D-Wave hardware | One-line sampler swap — BQM already compatible |
 | Live data via `yfinance` | Replace CSV loader |
 | Transaction costs in Hamiltonian | Add linear penalty term |
-| QAOA on Qiskit / Cirq | Gate-model comparison |
 | CVaR objective | Replace variance with conditional value-at-risk |
 | PCA for return factor model | Additional ML / dimensionality reduction |
 
