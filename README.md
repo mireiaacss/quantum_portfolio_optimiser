@@ -106,14 +106,11 @@ ensures the cardinality constraint dominates.
 git clone https://github.com/mireiaacss/quantum-portfolio-optimiser
 cd quantum-portfolio-optimiser
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install numpy matplotlib scikit-learn pyqubo dwave-neal
 ```
 
-Place `SP500_data.csv` in the project root (rows = trading days,
-columns = adjusted-close prices, first column = date label).
-
 ```bash
-python quantum_portfolio_optimizer.py
+python main.py
 ```
 
 
@@ -121,8 +118,8 @@ python quantum_portfolio_optimizer.py
 
 ```
 quantum-portfolio-optimiser/
-├── quantum_portfolio_optimizer.py   # Solvers, QUBO formulation, visualisation
-├── requirements.txt
+├── main.py   # Solvers, QUBO formulation, visualisation
+├── SP500_data.csv   # Dataset worked with
 ├── optimization_comparison.png      # Generated output
 └── README.md
 ```
